@@ -1,0 +1,21 @@
+# Runtime state and caches
+state/
+**/__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
+
+# Local secrets and credentials
+.env
+.env.*
+*secret*
+*token*
+credentials*.json
+keyring*
+
+# Local backup archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
